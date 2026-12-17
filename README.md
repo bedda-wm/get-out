@@ -37,12 +37,14 @@ matched with, whether there is a tie, and how it resolves.
 
 |  |  |  |
 |:--:|:--:|:--:|
-| <img src="assets/home.png" width="240" alt="Home screen"> | <img src="assets/discover.png" width="240" alt="Discover screen"> | <img src="assets/lobby.png" width="240" alt="Room lobby with participants"> |
-| **Home** | **Discover** | **The room fills up** |
-| <img src="assets/match-reveal.png" width="240" alt="Match reveal with Why It Fits breakdown"> | <img src="assets/top-picks.png" width="240" alt="Top Picks ranked for the group"> | <img src="assets/final-vote.png" width="240" alt="Final Vote ballot"> |
-| **The match, and why** | **Top Picks** | **Final Vote** |
-| <img src="assets/winner.png" width="240" alt="Winner screen"> | <img src="assets/its-on.png" width="240" alt="Locked plan"> | <img src="assets/activity-details.png" width="240" alt="Activity details"> |
-| **A winner** | **IT'S ON** | **Activity details** |
+| <img src="assets/home.png" width="240" alt="Home screen with a room in progress"> | <img src="assets/discover.png" width="240" alt="Discover screen"> | <img src="assets/search.png" width="240" alt="Search, by mood"> |
+| **Home** | **Discover** | **Search** |
+| <img src="assets/lobby.png" width="240" alt="Room lobby with participants"> | <img src="assets/preference-round.png" width="240" alt="A preference round"> | <img src="assets/match-reveal.png" width="240" alt="Match reveal with Why It Fits breakdown"> |
+| **The room fills up** | **Three quick rounds** | **The match, and why** |
+| <img src="assets/top-picks.png" width="240" alt="Top Picks ranked for the group"> | <img src="assets/final-vote.png" width="240" alt="Final Vote ballot"> | <img src="assets/winner.png" width="240" alt="Winner screen"> |
+| **Top Picks** | **Final Vote** | **A winner** |
+| <img src="assets/its-on.png" width="240" alt="Locked plan"> | <img src="assets/rooms.png" width="240" alt="Rooms, with a room still going"> | <img src="assets/activity-details.png" width="240" alt="Activity details"> |
+| **IT'S ON** | **Still going** | **Activity details** |
 
 ## What it does
 
